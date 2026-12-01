@@ -1,10 +1,10 @@
 {
-  "name": "20261127-RCCS",
-  "fit": "trace/20261127-RCCS.fit",
-  "gpx": "trace/20261127-RCCS.gpx",
-  "date": "2026-11-27",
+  "name": "20261201-RCCS",
+  "fit": "trace/20261201-RCCS.fit",
+  "gpx": "trace/20261201-RCCS.gpx",
+  "date": "2026-12-01",
   "heure": "18:30",
-  "titre": "Run'apéro Novembre",
-  "source": "https://api.sports-tracker.com/apiserver/v2/routes/export/D0_QpMTaudiTFknTNIZmJGdLYT5KsnpMCT5reDiVGoeGp05O1yzArOR-LojaMb-f?brand=SUUNTOAPP&format=gpx-route",
-  "publieeSurSpond": "2026-11-27T12:43:00+01:00"
+  "titre": "Entraînement spécifique du mardi",
+  "source": "https://connect.garmin.com/modern/course/531841547",
+  "publieeSurSpond": "2026-11-30T16:34:53+01:00"
 }

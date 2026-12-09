@@ -1,10 +1,10 @@
 {
-  "name": "20261205-RCCS",
-  "fit": "trace/20261205-RCCS.fit",
-  "gpx": "trace/20261205-RCCS.gpx",
-  "date": "2026-12-05",
-  "heure": "09:30",
-  "titre": "Téléthon",
-  "source": "https://connect.garmin.com/modern/course/532880712",
-  "publieeSurSpond": "2026-12-02T12:24:08+01:00"
+  "name": "20261209-RCCS",
+  "fit": "trace/20261209-RCCS.fit",
+  "gpx": "trace/20261209-RCCS.gpx",
+  "date": "2026-12-09",
+  "heure": "18:30",
+  "titre": "Sortie collective du mercredi",
+  "source": "https://connect.garmin.com/modern/course/533974643",
+  "publieeSurSpond": "2026-12-09T08:58:03+01:00"
 }

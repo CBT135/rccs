@@ -1,10 +1,10 @@
 {
-  "name": "20261215-RCCS",
-  "fit": "trace/20261215-RCCS.fit",
-  "gpx": "trace/20261215-RCCS.gpx",
-  "date": "2026-12-15",
+  "name": "20261216-RCCS",
+  "fit": "trace/20261216-RCCS.fit",
+  "gpx": "trace/20261216-RCCS.gpx",
+  "date": "2026-12-16",
   "heure": "18:30",
-  "titre": "Entraînement spécifique du mardi",
-  "source": "https://connect.garmin.com/modern/course/534769340",
-  "publieeSurSpond": "2026-12-15T13:01:29+01:00"
+  "titre": "Sortie collective du mercredi",
+  "source": "https://connect.garmin.com/modern/course/534854718",
+  "publieeSurSpond": "2026-12-16T12:20:37+01:00"
 }

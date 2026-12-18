@@ -1,10 +1,10 @@
 {
-  "name": "20261216-RCCS",
-  "fit": "trace/20261216-RCCS.fit",
-  "gpx": "trace/20261216-RCCS.gpx",
-  "date": "2026-12-16",
+  "name": "20261218-RCCS",
+  "fit": "trace/20261218-RCCS.fit",
+  "gpx": "trace/20261218-RCCS.gpx",
+  "date": "2026-12-18",
   "heure": "18:30",
-  "titre": "Sortie collective du mercredi",
-  "source": "https://connect.garmin.com/modern/course/534854718",
-  "publieeSurSpond": "2026-12-16T12:20:37+01:00"
+  "titre": "Sortie collective du vendredi",
+  "source": "https://api.sports-tracker.com/apiserver/v2/routes/export/HaauJIltOPnu3t_di38PDIqI5kIY1e-cypsOaOWpDBinS88UXyYiLnyvN87m_Ju_?brand=SUUNTOAPP&format=gpx-route",
+  "publieeSurSpond": "2026-12-18T11:36:30+01:00"
 }

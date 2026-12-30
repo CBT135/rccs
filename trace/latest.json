@@ -1,10 +1,10 @@
 {
-  "name": "20261223-RCCS",
-  "fit": "trace/20261223-RCCS.fit",
-  "gpx": "trace/20261223-RCCS.gpx",
-  "date": "2026-12-23",
+  "name": "20261230-RCCS",
+  "fit": "trace/20261230-RCCS.fit",
+  "gpx": "trace/20261230-RCCS.gpx",
+  "date": "2026-12-30",
   "heure": "18:30",
   "titre": "Sortie collective du mercredi",
-  "source": "https://connect.garmin.com/modern/course/535789092",
-  "publieeSurSpond": "2026-12-23T14:14:58+01:00"
+  "source": "https://connect.garmin.com/modern/course/537100245",
+  "publieeSurSpond": "2026-12-30T09:23:47+01:00"
 }
